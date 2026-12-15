@@ -18,7 +18,7 @@ else:
 """
 
 
-#find ll the digits that are prime in a number
+#find all the digits that are prime in a number
 """n=int(input("enter the number = "))
 m=n
 while(m>0):
