@@ -1,25 +1,25 @@
-# n=int(input("enter the number you want = "))
-# sum=0
-# for i in range(1,n//2+1):
-#     if (n%i==0):
-#         sum +=i
-#         print(i)
+n=int(input("enter the number you want = "))
+sum=0
+for i in range(1,n//2+1):
+    if (n%i==0):
+        sum +=i
+        print(i)
 
-# print(f"{sum} is your sum")
+print(f"{sum} is your sum")
 
 #question perfect numbers:
 
-# n=int(input("enter the number you want = "))
-# sum=0
-# for i in range(1,n//2+1):
-#     if (n%i==0):
-#         sum +=i
-#         print(i)
+n=int(input("enter the number you want = "))
+sum=0
+for i in range(1,n//2+1):
+    if (n%i==0):
+        sum +=i
+        print(i)
 
-# if(n==sum):
-#     print(f" {n} it is a perfect number")
-# else:
-#     print(f"{n} it is not perfect numbers")
+if(n==sum):
+    print(f" {n} it is a perfect number")
+else:
+    print(f"{n} it is not perfect numbers")
 
 #--------------------------------------------------------
 #break, continue, else:-
