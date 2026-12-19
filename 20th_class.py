@@ -1,4 +1,4 @@
-#strong number
+#find aall the strong number in a range
 
 n=int(input("enter the number = "))
 
@@ -15,4 +15,3 @@ for i in range(1,n+1):
     if(i==sum):
         print(f"{i} is a strong number")
     
-
