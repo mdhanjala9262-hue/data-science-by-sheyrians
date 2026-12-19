@@ -11,7 +11,7 @@ while(n>0):
 print(sum)
 """
 
-#print the number in reverse order
+#check the pelindrome number:
 
 n=int(input("enter the number = "))
 h=n
@@ -23,4 +23,4 @@ while(h>0):
 if(n==sum):
     print(f" {sum} is pelindrome number")
 else:
-     print("it is not pelindrome number")
+     print(f"it is not pelindrome number")
