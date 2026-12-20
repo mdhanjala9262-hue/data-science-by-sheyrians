@@ -134,7 +134,7 @@ Calculate the percentage and display whether the student passes (60% or more) or
 
 **Sample input:** C W C C W C C C W C
 
-**Sample output:** Score = 70%, Pass'''
+**Sample output:** Score = 70%, Pass
 
 correct=0
 wrong=0
@@ -149,5 +149,27 @@ if(percentage>=70):
     print(f"score = {percentage}, passed")
 else:
     print(f"score = {percentage}, failed")
-if(70.0==70):
-    print("true")
+'''
+
+#-------------------------------------------------------------
+
+'''### Q6. Daily Water Intake Goal
+
+A person needs to drink 3000 ml of water in a day. Each time they drink, they enter the amount in ml. The loop continues until the total reaches 3000 ml or more.
+
+Write a program to find:
+
+- How many times they drank water
+- The total amount of water consumed
+- Print "Goal Achieved" at the end
+
+**Sample input:** 500 600 700 800 600
+
+**Sample output:** Times = 5, Total = 3200 ml, Goal Achieved'''
+
+times=0
+total=0
+n=int(input("enter the amount of water you had = "))
+while(n<=3000):
+    
+
