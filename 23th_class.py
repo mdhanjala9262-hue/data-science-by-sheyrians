@@ -1,4 +1,4 @@
-#find the largest number in a digit:-
+'''#find the largest number in a digit:-
 n=int(input("enter the number = "))
 greater=0
 while(n>0):
@@ -29,4 +29,27 @@ for char in n:
     else:
         result=result+char
 print(result)
-print(5+"h")
+print(5+"h")'''
+
+#--------------------------------------------------------
+
+"""### Q2. Exam Result Check
+
+A teacher enters the marks of 10 students. A student who scores 40 or more passes.
+
+Write a program to find how many students passed and how many failed.
+
+**Sample input:** 35 78 40 22 90 55 39 41 60 28
+
+**Sample output:** Passed = 6, Failed = 4"""
+
+passed=0
+failed=0
+for i in range(10):
+    marks=int(input("enter the marks of students = "))
+    if(marks>=40):
+        passed +=1
+    else:
+        failed +=1
+print(f"total passed student is {passed}")
+print(f"total failed student is {failed}")
