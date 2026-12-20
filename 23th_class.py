@@ -177,5 +177,5 @@ while(total<=3000):
     
 print(f"the person drink {times} times ")
 print(f"the total amount of water consumed is = {total}")
-print(f"goal achieved ")
+print(f"the goal is successfully achieved")
 
