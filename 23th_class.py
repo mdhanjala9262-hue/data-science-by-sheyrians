@@ -169,7 +169,13 @@ Write a program to find:
 
 times=0
 total=0
-n=int(input("enter the amount of water you had = "))
-while(n<=3000):
+
+while(total<=3000):
+    n=int(input("enter the amount of water you had = "))
+    times +=1
+    total +=n
     
+print(f"the person drink {times} times ")
+print(f"the total amount of water consumed is = {total}")
+print(f"goal achieved ")
 
