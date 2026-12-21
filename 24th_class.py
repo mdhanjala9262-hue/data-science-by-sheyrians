@@ -1,4 +1,5 @@
-'''def brother(name):
+'''
+def brother(name):
     print(f"hello your name is {name}")
 
 brother("hanjla")
@@ -22,5 +23,6 @@ def info(name,age,numbers,email):
     print(f"your email is {email}")
 
 #situation1 -> you have to provide age before names
-  #for this situation you have default arguments
+#for this situation you have default arguments
 info(age=23,name="hamza ali mazhari",numbers=73283435672,email="hamza9262@gmail.com")
+#you cannot any positional arguments after a keyword or default arguments
