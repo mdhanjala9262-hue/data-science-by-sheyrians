@@ -1,6 +1,4 @@
- 
-
-def brother(name):
+'''def brother(name):
     print(f"hello your name is {name}")
 
 brother("hanjla")
@@ -11,4 +9,18 @@ brother("shoaib")
 def addition(a,b,c):
     print(f"your three number sum is {a+b+c}")
 #addition(12) #error(because we need to give two more arguments)
-addition(12,4,4)
+addition(12,4,4) #you can have multiple arguments and parameters
+'''
+#types of arguments/parameters:-
+
+#1) positional argunments
+
+def info(name,age,numbers,email):
+    print(f"your name is {name}")
+    print(f"your age  is {age}")
+    print(f"your numbers is {numbers}")
+    print(f"your email is {email}")
+
+#situation1 -> you have to provide age before names
+  #for this situation you have default arguments
+info(age=23,name="hamza ali mazhari",numbers=73283435672,email="hamza9262@gmail.com")
