@@ -11,7 +11,7 @@ def addition(a,b,c):
     print(f"your three number sum is {a+b+c}")
 #addition(12) #error(because we need to give two more arguments)
 addition(12,4,4) #you can have multiple arguments and parameters
-'''
+
 #types of arguments/parameters:-
 
 #1) positional argunments
@@ -49,3 +49,12 @@ def hello3():
 def hello4():
     print("hello4")
 hello1()
+'''
+#return keyword:-
+
+def hello():
+    print("how are you")
+    return "what is your name"
+hello()
+a=hello()
+print(a)
