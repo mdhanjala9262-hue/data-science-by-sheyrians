@@ -66,13 +66,20 @@ hello1()
 # hello()
 
 
-#print number from 1 to thousands
+#print number from 1 to thousands using function
+
+# def number(a=1,n=100):
+#     print(a)
+#     if(a==n):
+#         return 0
+#     number(a+1,n)
+# a=int(input("enter the initial number = "))
+# b=int(input("enter the last number = "))
+# number(a,b)
 
 def number(a=1,n=100):
-    print(a)
-    if(a==n):
+    if(a==n+1):
         return 0
     number(a+1,n)
-a=int(input("enter the initial number = "))
-b=int(input("enter the last number = "))
-number(a,b)
+    print(a)
+number()
