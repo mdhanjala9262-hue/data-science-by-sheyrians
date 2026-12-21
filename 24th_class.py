@@ -54,7 +54,7 @@ hello1()
 
 def hello():
     print("how are you")
-    return "what is your name"
+    return "what is your name" #return is like break statement in function, after return keyword no lines will executes
 hello()
 a=hello()
 print(a)
