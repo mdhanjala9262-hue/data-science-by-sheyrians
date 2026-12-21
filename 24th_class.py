@@ -34,3 +34,18 @@ def info(name,age,email,numbers=None):
     print(f"your numbers is {numbers}")
     print(f"your email is {email}")
 info("harsh",23,"harsh@gmail.com",12345678)
+
+#stack memory:-
+
+def hello1():
+    hello2()
+    print("hello1")
+def hello2():
+    hello3()
+    print("hello2")
+def hello3():
+    hello4()
+    print("hello3")
+def hello4():
+    print("hello4")
+hello1()
