@@ -52,9 +52,27 @@ hello1()
 '''
 #return keyword:-
 
-def hello():
-    print("how are you")
-    return "what is your name" #return is like break statement in function, after return keyword no lines will executes
-hello()
-a=hello()
-print(a)
+# def hello():
+#     print("how are you")
+#     return "what is your name" #return is like break statement in function, after return keyword no lines will executes
+# hello()
+# a=hello()
+# print(a)
+
+# def hello():
+#     print("how are you")
+#     return "what is your name"
+#     print("wow") #it wi
+# hello()
+
+
+#print number from 1 to thousands
+
+def number(a=1,n=100):
+    print(a)
+    if(a==n):
+        return 0
+    number(a+1,n)
+a=int(input("enter the initial number = "))
+b=int(input("enter the last number = "))
+number(a,b)
