@@ -26,3 +26,11 @@ def info(name,age,numbers,email):
 #for this situation you have default arguments
 info(age=23,name="hamza ali mazhari",numbers=73283435672,email="hamza9262@gmail.com")
 #you cannot any positional arguments after a keyword or default arguments
+
+#situation2 -> you dont have number of one students:-
+def info(name,age,email,numbers=None):
+    print(f"your name is {name}")
+    print(f"your age  is {age}")
+    print(f"your numbers is {numbers}")
+    print(f"your email is {email}")
+info("harsh",23,"harsh@gmail.com",12345678)
