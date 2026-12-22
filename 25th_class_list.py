@@ -1,0 +1,13 @@
+#list:-
+#syntax of list
+
+l=[12,13,14,15,26,37,40]
+print(type(l))
+print(l)
+
+#superpowers of list:-
+
+#heterogenous nature ->
+# - a list can store any kind of data type at the same time
+a=[12,34.2,"hello",[1,2,3],True,(1,2,3)]
+print(a)
