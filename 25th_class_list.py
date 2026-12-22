@@ -27,3 +27,17 @@ print(a)
 # -list can store duplicate value
 a=[12,12,12,12,12,12,12,12,13,14,13]
 print(a)
+
+#method 1 -> traversing over elements
+a=[1,34,5,43]
+for i in a:
+    print(i)
+
+#method2 -> iterating over index
+a=[1,34,5,43,23]
+s=len(a)
+print(s)
+for i in range(s):
+    if(i==2):
+        a[i]=30
+print(a)
