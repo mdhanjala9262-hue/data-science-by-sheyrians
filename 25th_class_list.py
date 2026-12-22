@@ -26,4 +26,3 @@ print(a)
 #4)duplicate ->
 # -list can store duplicate value
 a=[12,12,12,12,12,12,12,12,13,14,13]
-#
