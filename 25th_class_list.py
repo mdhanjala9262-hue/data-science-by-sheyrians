@@ -7,7 +7,12 @@ print(l)
 
 #superpowers of list:-
 
-#heterogenous nature ->
+#1)heterogenous nature ->
 # - a list can store any kind of data type at the same time
 a=[12,34.2,"hello",[1,2,3],True,(1,2,3)]
 print(a)
+
+#2)orderd ->
+a=[10,20,30,40,50]
+print (a[0])
+print(a[0:3])
