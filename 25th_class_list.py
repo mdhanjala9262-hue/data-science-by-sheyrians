@@ -22,3 +22,8 @@ print(a[0:3])
 a=[10,20,3,40]
 a[2]=30
 print(a)
+
+#4)duplicate ->
+# -list can store duplicate value
+a=[12,12,12,12,12,12,12,12,13,14,13]
+#
