@@ -32,3 +32,13 @@ print(a.index(10))
 a=[10,20,30,40,60]
 a.insert(4,50)
 print(a)
+
+#remove
+a=[10,20,30,40]
+print(a.pop(2))
+print(a)
+
+#remove
+a=[10,20,30,400]
+a.remove(400)
+print(a)
