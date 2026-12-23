@@ -23,3 +23,12 @@ a=[10,20,30,40]
 a.extend([1,2,3,4])
 a.extend("hello")
 print(a)
+
+#index 
+a=[10,20,30,40,10]
+print(a.index(10))
+
+#insert
+a=[10,20,30,40,60]
+a.insert(4,50)
+print(a)
