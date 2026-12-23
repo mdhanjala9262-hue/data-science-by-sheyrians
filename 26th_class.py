@@ -17,3 +17,9 @@ print(b)
 a=[10,20,30,40,10]
 b=a.count(10)
 print(b)
+
+#extend
+a=[10,20,30,40]
+a.extend([1,2,3,4])
+a.extend("hello")
+print(a)
