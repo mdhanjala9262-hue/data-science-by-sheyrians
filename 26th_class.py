@@ -42,3 +42,10 @@ print(a)
 a=[10,20,30,400]
 a.remove(400)
 print(a)
+
+#sort
+a=[10,400,300,40]
+a.sort()
+print(a)
+a.sort(reverse=True)
+print(a)
