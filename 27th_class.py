@@ -9,9 +9,8 @@
 # print(f"mean is {sum/n}")
 
 l=[1,2,2,3,1,4]
-s=len(l)
-for i in range(s):
-    for j in range(s-1):
-        if(i==j+i):
-           l.pop(i)
-print(l)
+res=[]
+for i in l:
+    if i not in res:
+        res.append(i)
+print(res)
