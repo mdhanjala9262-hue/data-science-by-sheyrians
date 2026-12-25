@@ -23,3 +23,14 @@ def greet(name:str):
     return f"hey mister {name}, i hope you are doing well"
 a=greet("hanjla")
 print(a)
+
+"""**2. Even or Odd** 
+
+Write a function `is_even(number)` that returns `True` if the number
+ is even and `False` otherwise."""
+
+def is_even(n:int):
+    if(n%2==0):
+        return "true"
+    return "false"
+print(is_even(23))
