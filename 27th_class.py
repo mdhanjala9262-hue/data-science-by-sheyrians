@@ -34,3 +34,18 @@ def is_even(n:int):
         return "true"
     return "false"
 print(is_even(23))
+
+"""**3. Largest of Three** 
+
+Write a function `largest(a, b, c)` that returns the largest of
+ three numbers without using `max()`."""
+
+def largest(a:int,b:int,c:int):
+    small=-1
+    if(a>b and a>c):
+        print(f"the greater number is {a}")
+    elif(b>a and b>c):
+        print(f"the greater number is {b}")
+    else:
+        print(f"the greater number is {c}")
+largest(50,70,60)
