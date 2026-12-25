@@ -62,3 +62,15 @@ def count_vowels(text:str):
             sum +=1
     return sum
 print(count_vowels("hello iw are you i hope you are fine"))
+
+"""**5. Remove Duplicates** 
+
+Write a function `remove_duplicates(items)` that returns a new list without duplicates, keeping the original order."""
+
+def remove_duplicates(items:list):
+    removed=[]
+    for i in items:
+        if i not in removed:
+            removed.append(i)
+    return removed
+print(remove_duplicates([1,4,3,1,8,60,121,8,1]))
