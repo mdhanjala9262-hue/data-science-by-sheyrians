@@ -49,3 +49,16 @@ def largest(a:int,b:int,c:int):
     else:
         print(f"the greater number is {c}")
 largest(50,70,60)
+
+"""**4. Count the Vowels** 
+
+Write a function `count_vowels(text)` that returns the number of vowels in a string.
+ It should count both uppercase and lowercase letters."""
+
+def count_vowels(text:str):
+    sum=0
+    for i in text:
+        if i in "aeiouAEIOU":
+            sum +=1
+    return sum
+print(count_vowels("hello iw are you i hope you are fine"))
