@@ -85,9 +85,24 @@ Output: 6
 (Explanation: 1 + 2 + 3 = 6)"""
 
 
-n=input("enter the number you want = ")
+n="hello25hgf87857"
 sum=0
 for i in n:
     if(i>="0" and i<="9"):
         sum += int(i)
 print(sum)
+
+"""Take a string as input and print the characters that are at
+even positions (position 0, 2, 4, ...).
+Use a counter variable to keep track of the position.
+(Do not use slicing like text[::2])
+
+Example:
+Input: "PYTHON"
+Output: P T O"""
+
+text="python"
+s= len(text)
+for i in range(s):
+    if(i%2==0):
+        print(text[i])
