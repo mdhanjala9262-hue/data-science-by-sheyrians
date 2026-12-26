@@ -74,3 +74,20 @@ def remove_duplicates(items:list):
             removed.append(i)
     return removed
 print(remove_duplicates([1,4,3,1,8,60,121,8,1]))
+
+"""Take a string as input and calculate the sum of all the digit
+characters present in it.
+Ignore letters, spaces and special characters.
+
+Example:
+Input: "a1b2c3"
+Output: 6
+(Explanation: 1 + 2 + 3 = 6)"""
+
+
+n=input("enter the number you want = ")
+sum=0
+for i in n:
+    if(i>="0" and i<="9"):
+        sum += int(i)
+print(sum)
