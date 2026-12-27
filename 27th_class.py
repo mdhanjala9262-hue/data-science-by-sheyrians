@@ -101,8 +101,8 @@ Example:
 Input: "PYTHON"
 Output: P T O"""
 
-text="python"
-s= len(text)
-for i in range(s):
-    if(i%2==0):
-        print(text[i])
+# text="python"
+# s= len(text)
+# for i in range(s):
+#     if(i%2==0):
+#         print(text[i])
