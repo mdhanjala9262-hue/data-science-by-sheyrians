@@ -3,8 +3,19 @@
 l=[12,23,13,45,12,78,15]
 size=len(l)
 largest =l[0]
+index=0
 for i in range(1,size):
     if(l[i]>largest):
+        index =i
         largest=l[i]
-print(f"largest number is {largest}")
+print(f"largest number is {largest} at index {index}")
 
+#sort
+a=[23,12,84,10,20]
+for i in range(len(a)-1):
+    for j in range(len(a)-1):
+        if(a[j]>a[j+1]):
+            a[j],a[j+1]=a[j+1],a[j]
+        else:
+            continue
+print(a)
