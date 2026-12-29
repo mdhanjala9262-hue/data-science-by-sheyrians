@@ -1,14 +1,14 @@
 #linear search
-# a=[12,45,67,23,89,34,78,0]
+a=[12,45,67,23,89,34,78,0]
 
-# target = int(input("please tell the number = "))
+target = 89
 
-# for i in range(len(a)):
-#     if(target==a[i]):
-#         print(f"you number is at the index {i}")
-#         break
-# else:
-#     print("element not found")
+for i in range(len(a)):
+    if(target==a[i]):
+        print(f"you number is at the index {i}")
+        break
+else:
+    print("element not found")
 
 
 #binary search algorithm
