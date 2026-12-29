@@ -7,3 +7,5 @@ for i in range(len(a)):
     if(target==a[i]):
         print(f"you number is at the index {i}")
         break
+else:
+    print("element not found")
