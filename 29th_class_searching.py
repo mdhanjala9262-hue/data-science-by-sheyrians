@@ -248,18 +248,14 @@ Output:
 # (2, 8)
 # (3, 7)
 """
-
-"""
-Question: Find the Most Frequent Element
-
-Given a list, find the element that appears the maximum
-number of times.
-
-Example:
-Input:  [1, 2, 2, 3, 2, 4, 4]
-Output: 2
-"""
-
-
-
 '''
+n=[2, 4, 3, 5, 7, 8]
+target=10
+
+for i in range(len(n)):
+    number=[]
+    for j in range(i+1,len(n)):
+        if(n[i]+n[j]==target):
+            number.append([n[i],n[j]])
+            print(number)
+        
